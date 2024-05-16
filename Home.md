@@ -14,7 +14,7 @@ This section outlines the development environment and practices.
 The repository hosts a JavaScript application with React designed to serve as a portfolio displaying the work of student-client projects from the North Seattle College AD program. These applications include Belinda's Closet, NSC Events, and Pelletier Construction Group.
 
 ## Technologies
-Built using JavaScript and React, the application also incorporates JSON and CSS in its structure and follows RESTful API principles.
+Built using JavaScript and React, the application also incorporates JSON and CSS in its structure.
 
 ## Collaboration
 The repository is open for contributions and aims to be a collaborative effort among students and faculty.
