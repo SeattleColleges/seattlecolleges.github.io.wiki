@@ -3,7 +3,7 @@ Welcome to the SeattleColleges.github.io wiki!
 ## Development
 This section outlines the development environment and practices.
 * [User Story & Issue Naming Conventions](https://github.com/SeattleColleges/SeattleColleges.github.io/wiki/User-Story-&-Issue-Naming-Conventions)
-* [Git Branch Naming Convention](https://github.com/SeattleColleges/nsc-events/wiki/Development#git-branch-naming-convention)
+* [Git Branch Naming Convention](https://github.com/SeattleColleges/SeattleColleges.github.io/wiki/Development)
 * [Pull Request Guidelines](https://github.com/SeattleColleges/SeattleColleges.github.io/wiki/Push-Pull-Request-Guidelines)
 
 ### Git Branching Strategy
